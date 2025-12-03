@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Konwerter: binarny - dziesiętny</h1>
+    <div>
+    <p>HTML + JavaScript. Klasyczny algorytm(dzielenie przez 2, akumulacja bitów)</p>
+    <button id="modeBinDec" disabled="true">Bin - Dec</button>
+    <button id="modeDecBin">Dec - Bin</button>
+    </div>
+    <form>
+        <label id="inputLabel">Liczba binarna</label><br>
+        <input id="inputValue" type="number" placeholder="np. 10011"><br><br>
+
+        <input id="convert" type="submit" value="Konwertuj">
+        <input id="reset" type="reset" value="Wyczyść">
+    </form>
+    <p id="result">Wynik: </p> 
+
+
+    <script type="module" src="./app.js"></script>
+</body>
+</html>

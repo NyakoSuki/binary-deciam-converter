@@ -1,0 +1,55 @@
+*
+{
+    background-color: #ddd;
+}
+input[id="inputValue"]
+{
+    border: 1px,lightgreen,solid;
+    border-radius: 10px;
+    background-color: #bbb;
+    width: 400px;
+    height: 30px;
+    margin-left: 5px;
+}
+h1
+{
+    height: 5px;
+}
+div
+{
+    display: flex;
+}
+input[id="convert"]
+{
+    border-radius: 10px;
+    background-color: lightgreen;
+    border: none;
+    width: 80px;
+    height: 30px;
+    color: white;
+}
+input[id="reset"]
+{
+    border-radius: 10px;
+    background-color: lightcoral;
+    border: none;
+    width: 80px;
+    height: 30px;
+    color: white;
+}
+button[id="modeBinDec"], button[id="modeDecBin"]
+{
+    border: none;
+    float: right;
+    border-radius: 10px;
+    width: 80px;
+    height: 30px;
+}
+button[id="modeBinDec"]
+{
+    margin-left: 150px;
+}
+button[id="modeBinDec"]:enabled, button[id="modeDecBin"]:enabled
+{
+    background-color: lightgreen;
+}
